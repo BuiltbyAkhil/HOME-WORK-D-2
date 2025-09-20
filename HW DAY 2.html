@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Contact Manager</title>
+</head>
+<body>
+
+  <h2>Contact Info</h2>
+
+  <script>
+    
+    var contact1 = {
+      name: "Akhil M",
+      phone: "123-456-7890",
+      email: "akhil@gmail.com",
+      getInfo: function() {
+        return "Name: " + this.name + ", Phone: " + this.phone + ", Email: " + this.email;
+      }
+    };
+
+    
+    var contact2 = {
+      name: "Henry Don",
+      phone: "987-654-3210",
+      email: "Henry@example.com",
+      getInfo: function() {
+        return "Name: " + this.name + ", Phone: " + this.phone + ", Email: " + this.email;
+      }
+    };
+
+    
+    function printContactInfo(contact) {
+      
+      console.log(contact.getInfo());
+
+      
+      document.write(contact.getInfo() + "<br>");
+    }
+
+    
+    printContactInfo(contact1);
+    printContactInfo(contact2);
+  </script>
+
+</body>
+</html>
